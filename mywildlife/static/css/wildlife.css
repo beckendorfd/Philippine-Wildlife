@@ -1,0 +1,19 @@
+body {background-color: #FFFDD0;
+    margin-left: 100px;
+    margin-right: 100px;}
+
+h1, p {text-align: center;}
+
+.fullpage {width: 100%;}
+
+table, td, th {border-collapse: collapse;
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;}
+
+    img {width: 33%;
+     margin-left: 33%;
+    margin-right: 33%;
+    margin-top: 50px;}
+
+td {width: 50%;}

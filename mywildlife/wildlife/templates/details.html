@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/wildlife.css' %}">
+</head>
+<body>
+    <p><a href="{% url 'wildlife_list' %}">Back to Wildlife List</a></p>
+    <h1 id="animal">{{ specimen.common }}</h1>
+    <div>
+    <table class="fullpage">
+    <tr><td><strong>Kingdom:</strong> {{ specimen.kingdom }}</td><td><strong>Family:</strong> {{ specimen.family }}</td></tr>
+    <tr><td><strong>Phylum:</strong> {{ specimen.phylum }}</td><td><strong>Genus:</strong> {{ specimen.genus }}</td></tr>
+    <tr><td><strong>Class:</strong> {{ specimen.kaikyuu }}</td><td><strong>Species:</strong> {{ specimen.species }}</td></tr>
+    <tr><td><strong>Order:</strong> {{ specimen.order }}</td><td><strong>IUCN Status:</strong> {{ specimen.iucn }}</td></tr>
+    </table>
+    </div>
+    <div>
+        {% if specimen.common == "Philippine Cobra" %}
+            <img src="{% static 'images/3.jpg' %}" alt="Philippine Cobra">
+        {% elif specimen.common == "Philippine Eagle" %}
+            <img src="{% static 'images/philippineeagle.jpg' %}" alt="Philippine Eagle">
+        {% elif specimen.common == "Milkfish" %}
+            <img src="{% static 'images/milkfish.jpg' %}" alt="Milkfish">
+        {% elif specimen.common == "Philippine Brown Deer" %}
+            <img src="{% static 'images/deer.jpg' %}" alt="Philippine Brown Deer">
+        {% elif specimen.common == "Philippine Crocodile" %}
+            <img src="{% static 'images/philippinecrocodile.jpg' %}" alt="Philippine Crocodile">
+        {% endif %}
+    </div>
+</body>
+</html>
+</html>
